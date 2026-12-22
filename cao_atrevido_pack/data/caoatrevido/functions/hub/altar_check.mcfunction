@@ -1,1 +1,0 @@
-# futura lógica das relíquias
