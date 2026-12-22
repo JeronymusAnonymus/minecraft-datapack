@@ -10,6 +10,36 @@
     "grass_color": 6710886,
     "foliage_color": 5592405
   },
-  "spawn_settings": {},
-  "generation_settings": {}
+  "spawn_settings": {
+    "creature_spawn_probability": 0.1,
+    "spawners": {
+      "monster": [
+        {
+          "type": "minecraft:zombie",
+          "weight": 6,
+          "minCount": 1,
+          "maxCount": 3
+        }
+      ]
+    },
+    "spawn_costs": {}
+  },
+  "generation_settings": {
+    "carvers": {},
+    "features": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "caoatrevido:factory_pillar"
+      ],
+      []
+    ]
+  }
 }

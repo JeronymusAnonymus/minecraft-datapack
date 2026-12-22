@@ -5,11 +5,47 @@
   "effects": {
     "fog_color": 10092543,
     "water_color": 4159204,
-    "water_fog_color": 329011,
+    "water_fog_color": 4159204,
     "sky_color": 8930338,
     "grass_color": 14548991,
     "foliage_color": 15658734
   },
-  "spawn_settings": {},
-  "generation_settings": {}
+  "spawn_settings": {
+    "creature_spawn_probability": 0.1,
+    "spawners": {
+      "creature": [
+        {
+          "type": "minecraft:fox",
+          "weight": 6,
+          "minCount": 1,
+          "maxCount": 2
+        },
+        {
+          "type": "minecraft:rabbit",
+          "weight": 6,
+          "minCount": 2,
+          "maxCount": 3
+        }
+      ]
+    },
+    "spawn_costs": {}
+  },
+  "generation_settings": {
+    "carvers": {},
+    "features": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "caoatrevido:dream_tree"
+      ],
+      []
+    ]
+  }
 }

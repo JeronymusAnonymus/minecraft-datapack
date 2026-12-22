@@ -6,10 +6,44 @@
     "fog_color": 12638463,
     "water_color": 4445678,
     "water_fog_color": 4445678,
-    "sky_color": 10079487,
+    "sky_color": 16776960,
     "grass_color": 16777045,
     "foliage_color": 16755200
   },
-  "spawn_settings": {},
-  "generation_settings": {}
+  "spawn_settings": {
+    "creature_spawn_probability": 0.1,
+    "spawners": {
+      "creature": [
+        {
+          "type": "minecraft:cat",
+          "weight": 8,
+          "minCount": 1,
+          "maxCount": 3
+        },
+        {
+          "type": "minecraft:rabbit",
+          "weight": 6,
+          "minCount": 2,
+          "maxCount": 3
+        }
+      ]
+    },
+    "spawn_costs": {}
+  },
+  "generation_settings": {
+    "carvers": {},
+    "features": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  }
 }

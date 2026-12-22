@@ -1,0 +1,32 @@
+{
+  "parent": "caoatrevido:first_relic",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": "Colecionador de Relíquias",
+    "description": "Tem cristal, essência e núcleo ao mesmo tempo no inventário",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "relics": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:amethyst_shard"
+          },
+          {
+            "items": "minecraft:echo_shard"
+          },
+          {
+            "items": "minecraft:nether_star"
+          }
+        ]
+      }
+    }
+  }
+}

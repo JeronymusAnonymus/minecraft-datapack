@@ -10,6 +10,44 @@
     "grass_color": 52479,
     "foliage_color": 65535
   },
-  "spawn_settings": {},
-  "generation_settings": {}
+  "spawn_settings": {
+    "creature_spawn_probability": 0.1,
+    "spawners": {
+      "creature": [
+        {
+          "type": "minecraft:axolotl",
+          "weight": 4,
+          "minCount": 1,
+          "maxCount": 2
+        }
+      ],
+      "monster": [
+        {
+          "type": "minecraft:spider",
+          "weight": 6,
+          "minCount": 1,
+          "maxCount": 3
+        }
+      ]
+    },
+    "spawn_costs": {}
+  },
+  "generation_settings": {
+    "carvers": {},
+    "features": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "caoatrevido:giant_crystal"
+      ],
+      []
+    ]
+  }
 }

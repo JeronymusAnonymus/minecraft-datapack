@@ -1,0 +1,2 @@
+gamerule announceAdvancements true
+gamerule playersSleepingPercentage 1

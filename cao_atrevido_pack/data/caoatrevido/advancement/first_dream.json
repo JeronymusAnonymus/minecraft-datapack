@@ -1,0 +1,32 @@
+{
+  "parent": "caoatrevido:first_sleep",
+  "display": {
+    "icon": {
+      "id": "minecraft:echo_shard"
+    },
+    "title": "Primeiro Sonho",
+    "description": "Visita a dimensão dos sonhos",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "dream": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "dimension": "caoatrevido:dreams"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

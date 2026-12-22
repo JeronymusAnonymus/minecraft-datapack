@@ -1,32 +1,11 @@
-# Minecraft Data Pack
+# Cao Atrevido World Expansion — datapack
 
-This data pack is designed to enhance the Minecraft experience with custom dimensions, biomes, functions, and advancements.
+Esta pasta (`cao_atrevido_pack/`, com `pack.mcmeta`) é o datapack: copia-a
+para `<mundo>/datapacks/` ou usa o zip de instalação. Minecraft Java
+1.21.7/1.21.8 (`pack_format` 81).
 
-> **Work in progress.** The pack is not finished yet: many files are still
-> empty placeholders, so not everything below works already. Back up your
-> world before trying it. See the repository README for the full picture.
-
-## Planned / in-progress features
-
-- **Custom Dimensions**: Explore new worlds with unique settings and features.
-- **Biomes**: Discover various biomes, each with its own characteristics and resources.
-- **Functions**: Automate gameplay with custom commands executed on load and every tick.
-- **Advancements**: Track player progress with custom advancements for entering the world and completing quests.
-
-## Installation
-
-1. Download or clone the repository.
-2. Copy this `cao_atrevido_pack/` folder (the one containing `pack.mcmeta`,
-   not the repository root) into the `datapacks` folder of your Minecraft
-   world, so you end up with `datapacks/cao_atrevido_pack/pack.mcmeta`.
-3. Start the world, or run the command `/reload` in the game if the world is
-   already running, to load the data pack.
-
-## Usage
-
-- Use the provided functions to interact with the new features.
-- Check the advancements to see your progress and unlock new content.
-
-## License
-
-This project is open-source and can be modified and shared under the terms of the MIT License. See [../LICENSE](../LICENSE).
+Como jogar, comandos e conteúdo: ver o README da raiz do repositório.
+Resumo: dorme numa cama para a dimensão dos Sonhos;
+`/function caoatrevido:world/enter` para o Mundo Atrevido (6 biomas);
+`/function caoatrevido:quests/start` para as missões; deposita 3 relíquias
+no altar para desbloquear o boss Cão Atrevido Supremo.

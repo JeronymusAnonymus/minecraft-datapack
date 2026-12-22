@@ -1,0 +1,36 @@
+{
+  "parent": "caoatrevido:enter_world",
+  "display": {
+    "icon": {
+      "id": "minecraft:warden_spawn_egg"
+    },
+    "title": "Cão Atrevido Supremo Derrotado",
+    "description": "Derrota o boss final no altar",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:warden"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 200,
+    "loot": [
+      "caoatrevido:bosses/atrevido_boss"
+    ]
+  }
+}

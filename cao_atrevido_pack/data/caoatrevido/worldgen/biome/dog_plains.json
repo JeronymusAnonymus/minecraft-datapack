@@ -5,11 +5,45 @@
   "effects": {
     "fog_color": 12638463,
     "water_color": 4159204,
-    "water_fog_color": 329011,
+    "water_fog_color": 4159204,
     "sky_color": 7907327,
     "grass_color": 9286496,
     "foliage_color": 10387789
   },
-  "spawn_settings": {},
-  "generation_settings": {}
+  "spawn_settings": {
+    "creature_spawn_probability": 0.1,
+    "spawners": {
+      "creature": [
+        {
+          "type": "minecraft:wolf",
+          "weight": 12,
+          "minCount": 2,
+          "maxCount": 4
+        },
+        {
+          "type": "minecraft:sheep",
+          "weight": 8,
+          "minCount": 2,
+          "maxCount": 4
+        }
+      ]
+    },
+    "spawn_costs": {}
+  },
+  "generation_settings": {
+    "carvers": {},
+    "features": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  }
 }
