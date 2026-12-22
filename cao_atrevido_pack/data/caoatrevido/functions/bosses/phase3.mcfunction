@@ -1,1 +1,0 @@
-effect give @a levitation 2 0 true
