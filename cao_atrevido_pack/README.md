@@ -2,7 +2,7 @@
 
 Esta pasta (`cao_atrevido_pack/`, com `pack.mcmeta`) é o datapack: copia-a
 para `<mundo>/datapacks/` ou usa o zip de instalação. Minecraft Java
-1.21.7/1.21.8 (`pack_format` 81).
+26.3 (`pack_format` 81).
 
 Como jogar, comandos e conteúdo: ver o README da raiz do repositório.
 Resumo: dorme numa cama para a dimensão dos Sonhos;

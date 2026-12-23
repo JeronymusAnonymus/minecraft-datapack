@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:tree",
+  "trunk_provider": {
+    "id": "minecraft:cherry_log",
+    "properties": {
+      "axis": "y"
+    }
+  },
+  "foliage_provider": {
+    "id": "minecraft:cherry_leaves",
+    "properties": {
+      "persistent": "false",
+      "distance": "7",
+      "waterlogged": "false"
+    }
+  },
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size",
+    "limit": 1,
+    "lower_size": 1,
+    "upper_size": 1
+  },
+  "trunk_placer": {
+    "type": "minecraft:straight_trunk_placer",
+    "base_height": 6,
+    "height_rand_a": 2,
+    "height_rand_b": 1
+  },
+  "foliage_placer": {
+    "type": "minecraft:blob_foliage_placer",
+    "radius": 3,
+    "offset": 0,
+    "height": 4
+  },
+  "decorators": [],
+  "ignore_vines": true,
+  "below_trunk_provider": "minecraft:soil_beneath_tree"
+}

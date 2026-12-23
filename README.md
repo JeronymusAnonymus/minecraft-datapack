@@ -8,7 +8,7 @@ Feito por **Cao_Atrevido / C_A Studios**.
 quests, an altar and a final boss — all in vanilla, no mods needed.
 English summary at the bottom.*
 
-> **Versão / Version:** Minecraft Java **1.21.7 / 1.21.8** (`pack_format` 81).
+> **Versão / Version:** Minecraft Java **26.3 / 26.3** (`pack_format` 81).
 > Faz backup do mundo antes de instalar. / Back up your world first.
 
 ## Instalar / Install
@@ -104,10 +104,22 @@ dimensões, biomas) resolvem para ficheiros reais.
 python3 tools/validate_pack.py cao_atrevido_pack
 ```
 
+## Limpeza pendente / Pending cleanup (opcional)
+
+Restam 27 ficheiros antigos na pasta plural
+`cao_atrevido_pack/data/caoatrevido/functions/` (`tick.mcfunction` +
+`loot/`, `player/`, `quests/`, `setup/`, `sleep/`, `spawn/`, `world/`).
+O Minecraft 1.21.2+ **ignora** essa pasta (a válida é `function/`), por
+isso não partem nada — são só duplicados antigos. Podes apagar a pasta
+`functions/` inteira de uma vez no GitHub quando quiseres. O `pack.png`
+vazio foi removido do repositório; o ícone real vai dentro do zip de
+instalação (para o teres no repo, faz upload do PNG para
+`cao_atrevido_pack/pack.png`).
+
 ## English summary
 
 Install the zip (or the `cao_atrevido_pack/` folder) into your world's
-`datapacks` folder on Minecraft Java 1.21.7/1.21.8. Sleep in a bed to visit
+`datapacks` folder on Minecraft Java 26.3. Sleep in a bed to visit
 the Dream dimension, run `/function caoatrevido:world/enter` for the
 6-biome Atrevido World, start quests, deposit 3 relics at the altar
 (`/function caoatrevido:hub/setup` + `hub/item_drop`) to unlock the final

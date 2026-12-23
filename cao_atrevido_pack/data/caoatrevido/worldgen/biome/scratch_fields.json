@@ -3,47 +3,53 @@
   "temperature": 0.9,
   "downfall": 0.3,
   "effects": {
-    "fog_color": 12638463,
     "water_color": 4445678,
-    "water_fog_color": 4445678,
-    "sky_color": 16776960,
     "grass_color": 16777045,
     "foliage_color": 16755200
   },
-  "spawn_settings": {
-    "creature_spawn_probability": 0.1,
-    "spawners": {
-      "creature": [
-        {
-          "type": "minecraft:cat",
-          "weight": 8,
-          "minCount": 1,
-          "maxCount": 3
-        },
-        {
-          "type": "minecraft:rabbit",
-          "weight": 6,
-          "minCount": 2,
-          "maxCount": 3
-        }
-      ]
+  "attributes": {
+    "minecraft:gameplay/creature_world_gen_spawn_probability": 0.1,
+    "minecraft:gameplay/natural_mob_spawns": {
+      "spawns_by_category": {
+        "creature": [
+          {
+            "type": "minecraft:cat",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 3
+            },
+            "weight": 8
+          },
+          {
+            "type": "minecraft:rabbit",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 2,
+              "max_inclusive": 3
+            },
+            "weight": 6
+          }
+        ]
+      },
+      "spawn_costs": {}
     },
-    "spawn_costs": {}
+    "minecraft:visual/fog_color": "#c0d8ff",
+    "minecraft:visual/sky_color": "#ffff00",
+    "minecraft:visual/water_fog_color": "#43d5ee"
   },
-  "generation_settings": {
-    "carvers": {},
-    "features": [
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
-    ]
-  }
+  "carvers": [],
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ]
 }

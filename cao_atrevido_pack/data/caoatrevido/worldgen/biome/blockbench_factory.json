@@ -3,43 +3,46 @@
   "temperature": 1.0,
   "downfall": 0.0,
   "effects": {
-    "fog_color": 10526880,
     "water_color": 2434591,
-    "water_fog_color": 2434591,
-    "sky_color": 8421504,
     "grass_color": 6710886,
     "foliage_color": 5592405
   },
-  "spawn_settings": {
-    "creature_spawn_probability": 0.1,
-    "spawners": {
-      "monster": [
-        {
-          "type": "minecraft:zombie",
-          "weight": 6,
-          "minCount": 1,
-          "maxCount": 3
-        }
-      ]
+  "attributes": {
+    "minecraft:gameplay/creature_world_gen_spawn_probability": 0.1,
+    "minecraft:gameplay/natural_mob_spawns": {
+      "spawns_by_category": {
+        "monster": [
+          {
+            "type": "minecraft:zombie",
+            "count": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 3
+            },
+            "weight": 6
+          }
+        ]
+      },
+      "spawn_costs": {}
     },
-    "spawn_costs": {}
+    "minecraft:visual/fog_color": "#a0a0a0",
+    "minecraft:visual/sky_color": "#808080",
+    "minecraft:visual/water_fog_color": "#25261f"
   },
-  "generation_settings": {
-    "carvers": {},
-    "features": [
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [
-        "caoatrevido:factory_pillar"
-      ],
-      []
-    ]
-  }
+  "carvers": [],
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "caoatrevido:factory_pillar"
+    ],
+    []
+  ]
 }
